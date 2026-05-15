@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="description" content="电子甜品依赖度 — 娱乐向自测，非心理诊断" />
+    <title>电子甜品依赖度</title>
+    <!-- 不使用 Google Fonts，避免墙内阻塞首屏 -->
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <!-- 欢迎 -->
+      <section id="screen-welcome" class="screen active">
+        <h1>电子甜品依赖度</h1>
+        <p class="sub">测的不是病，是你会把互联网当几分甜。约 2 分钟，12 题 + 2 道彩蛋。</p>
+        <figure class="mascot-preview">
+          <img
+            src="./assets/electronic-dessert-mascot-v1.png"
+            width="280"
+            height="280"
+            alt="电子甜品依赖度 风格示意吉祥物"
+            loading="lazy"
+          />
+          <figcaption>风格示意 · 原创吉祥物草图，后续可替换为正式标签小人</figcaption>
+        </figure>
+        <div class="card">
+          <p style="margin: 0; font-size: 0.9rem; color: var(--muted)">
+            你将得到：<strong style="color: var(--text)">甜品冲动指数 0～36</strong>、主档位、2～3 个副标签，以及一张
+            <strong style="color: var(--text)">24 小时「虚构」折线图</strong>（娱乐示意）。
+          </p>
+        </div>
+        <button type="button" class="btn btn-primary" id="btn-start">开始测评</button>
+        <p class="disclaimer">
+          本页面仅供娱乐与自嘲式社交分享，不构成心理诊断或医疗建议。请理性对待结果。
+        </p>
+      </section>
+
+      <!-- 答题 -->
+      <section id="screen-quiz" class="screen">
+        <h1 style="font-size: 1.1rem">电子甜品依赖度</h1>
+        <div id="progress-wrap" class="progress-wrap" style="display: none">
+          <div class="progress-meta">
+            <span id="progress-label">主问卷 1/12</span>
+            <span>第 <span id="q-index">1</span> / <span id="q-total">12</span> 题</span>
+          </div>
+          <div class="progress-bar">
+            <div id="progress-fill" class="progress-fill"></div>
+          </div>
+        </div>
+        <div class="card" style="flex: 1">
+          <h2 id="q-title" class="q-title"></h2>
+          <div id="options" class="options"></div>
+        </div>
+        <p class="disclaimer">娱乐自测，可随时退出。</p>
+      </section>
+
+      <!-- 结果 -->
+      <section id="screen-result" class="screen">
+        <h1 style="font-size: 1.1rem">你的结果</h1>
+        <div id="result-card">
+          <p class="result-score">甜品冲动指数 <strong id="res-score">0</strong> / 36 · 甜度约 <strong id="res-sweet">0</strong> / 10</p>
+          <h2 id="res-tier" class="result-tier"></h2>
+          <p id="res-line" class="result-line"></p>
+          <div class="result-art-row">
+            <img id="tier-art" class="tier-art" src="" alt="" hidden />
+            <div id="tag-art-strip" class="tag-art-strip" aria-label="副标签配图"></div>
+          </div>
+          <div id="res-tags" class="tags"></div>
+          <div class="chart-wrap">
+            <svg id="chart-svg" xmlns="http://www.w3.org/2000/svg" aria-label="24 小时虚构折线图"></svg>
+            <p class="chart-foot">横轴为小时（0～24），纵轴为娱乐化虚构指数，非医学数据。</p>
+          </div>
+          <p id="egg-extra" class="egg-line"></p>
+          <p class="chart-foot" style="margin-top: 0.75rem; opacity: 0.85">
+            #电子甜品依赖度 · #线上人格备案 · #我的24小时冲浪甜度
+          </p>
+          <p class="chart-foot" style="margin-top: 0.35rem">（娱乐自评，非心理诊断）</p>
+        </div>
+
+        <p class="share-hint">复制下方文案可直接发群 / 动态；保存图片若失败请手动截图结果框。</p>
+        <textarea
+          id="share-text"
+          readonly
+          rows="10"
+          style="
+            width: 100%;
+            border-radius: 12px;
+            border: 1px solid var(--line);
+            background: var(--surface2);
+            color: var(--text);
+            padding: 0.75rem;
+            font-size: 0.8rem;
+            font-family: inherit;
+            resize: vertical;
+            margin-bottom: 0.5rem;
+          "
+        ></textarea>
+        <div class="actions-row">
+          <button type="button" class="btn btn-primary" id="btn-copy">复制分享文案</button>
+          <button type="button" class="btn btn-secondary" id="btn-download">保存结果为图片</button>
+          <button type="button" class="btn btn-ghost" id="btn-retry">重新测评</button>
+        </div>
+        <p class="disclaimer">@ 好友比比谁更「甜」——开心就好。</p>
+      </section>
+    </div>
+
+    <!-- html2canvas 已内置 vendor，避免 jsDelivr 等境外 CDN 被墙或慢 -->
+    <script src="./vendor/html2canvas.min.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
