@@ -11,7 +11,7 @@
 | `h5/index.html` | 页面入口 |
 | `h5/app.js` | 题库、计分、标签规则、折线数据、导出逻辑 |
 | `h5/style.css` | 样式（深色主题、系统字体栈） |
-| `h5/assets/` | 主档位 / 副标签 / 欢迎页吉祥物等 PNG 配图 |
+| `h5/assets/` | 主档位 / 副标签 / 欢迎页吉祥物等 **WebP** 配图（由脚本自 PNG 压缩生成） |
 | `h5/vendor/html2canvas.min.js` | 本地集成的 html2canvas（减少境外 CDN 依赖） |
 | `docs/趣味人格测评-产品规划.md` | 题库、档位、标签触发规则与传播要点（规划稿） |
 
@@ -27,6 +27,17 @@ npx --yes serve .
 ```
 
 终端会打印本地访问地址，用浏览器打开即可完整体验（含「保存结果为图片」）。
+
+### 重新压缩配图（可选）
+
+若你更换了 `assets` 里的 PNG 源图，可在 `h5` 目录执行：
+
+```bash
+npm install
+npm run assets:compress
+```
+
+脚本会把 PNG 转为 **WebP（quality 82，限制宽度）** 并删除对应 PNG；随后请保持 `app.js` / `index.html` 中的路径为 `.webp`。
 
 ---
 

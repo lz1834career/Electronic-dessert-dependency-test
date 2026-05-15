@@ -156,30 +156,30 @@ const TIER_RULES = [
 
 /** 主档位配图（与 assets 文件名对应） */
 const TIER_ASSETS = {
-  胰岛素抵抗级摸鱼王: "./assets/tier-insulin-resistance.png",
-  高糖预警冲浪选手: "./assets/tier-high-sugar.png",
-  代糖自律表演艺术家: "./assets/tier-artificial-sweetener.png",
-  清水辟谷互联网隐士: "./assets/tier-plain-water-hermit.png",
+  胰岛素抵抗级摸鱼王: "./assets/tier-insulin-resistance.webp",
+  高糖预警冲浪选手: "./assets/tier-high-sugar.webp",
+  代糖自律表演艺术家: "./assets/tier-artificial-sweetener.webp",
+  清水辟谷互联网隐士: "./assets/tier-plain-water-hermit.webp",
 };
 
 /** 副标签配图（与规划 16 条标签一一对应，资源均本地 ./assets） */
 const TAG_ASSETS = {
-  梗图消化不良者: "./assets/tag-meme-indigestion.png",
-  评论区哲学家: "./assets/tag-comments-philosopher.png",
-  "深夜 emo 冲锋手": "./assets/tag-late-night-emo.png",
-  电子榨菜搭饭专员: "./assets/tag-digital-pickle-meal.png",
-  红点驯兽师: "./assets/tag-red-dot-tamer.png",
-  算法饲养员: "./assets/tag-algorithm-feeder.png",
-  吃瓜一线驻场记者: "./assets/tag-gossip-reporter.png",
-  划重点但从划走选手: "./assets/tag-highlight-swipe.png",
-  壁纸级收藏家: "./assets/tag-wallpaper-hoarder.png",
-  睡前最后亿刷受害人: "./assets/tag-last-scroll-bed.png",
-  手机先睡我垫后: "./assets/tag-phone-sleeps-first.png",
-  充电口生物钟持有人: "./assets/tag-outlet-anxiety.png",
-  摸鱼雷达满格员: "./assets/tag-slacking-radar.png",
-  "@全员恐惧症候群": "./assets/tag-at-everyone-fear.png",
-  线上高强度线下省电模式: "./assets/tag-online-offline-mode.png",
-  嘴硬代糖人: "./assets/tag-denial-sweetener.png",
+  梗图消化不良者: "./assets/tag-meme-indigestion.webp",
+  评论区哲学家: "./assets/tag-comments-philosopher.webp",
+  "深夜 emo 冲锋手": "./assets/tag-late-night-emo.webp",
+  电子榨菜搭饭专员: "./assets/tag-digital-pickle-meal.webp",
+  红点驯兽师: "./assets/tag-red-dot-tamer.webp",
+  算法饲养员: "./assets/tag-algorithm-feeder.webp",
+  吃瓜一线驻场记者: "./assets/tag-gossip-reporter.webp",
+  划重点但从划走选手: "./assets/tag-highlight-swipe.webp",
+  壁纸级收藏家: "./assets/tag-wallpaper-hoarder.webp",
+  睡前最后亿刷受害人: "./assets/tag-last-scroll-bed.webp",
+  手机先睡我垫后: "./assets/tag-phone-sleeps-first.webp",
+  充电口生物钟持有人: "./assets/tag-outlet-anxiety.webp",
+  摸鱼雷达满格员: "./assets/tag-slacking-radar.webp",
+  "@全员恐惧症候群": "./assets/tag-at-everyone-fear.webp",
+  线上高强度线下省电模式: "./assets/tag-online-offline-mode.webp",
+  嘴硬代糖人: "./assets/tag-denial-sweetener.webp",
 };
 
 /** @typedef {{ priority: number, label: string, test: (a: number[], s: number, egg: number[]) => boolean }} TagRule */

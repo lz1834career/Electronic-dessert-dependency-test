@@ -1,0 +1,11 @@
+{
+  "name": "electronic-dessert-h5",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "assets:compress": "node scripts/compress-assets.mjs"
+  },
+  "devDependencies": {
+    "sharp": "^0.33.5"
+  }
+}
